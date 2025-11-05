@@ -1,0 +1,23 @@
+{
+  "name": "backend1",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "tsc -b && node ./dist/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@types/typescript": "^0.4.29",
+    "@types/websocket": "^1.0.10",
+    "@types/ws": "^8.18.1",
+    "chess": "^1.2.2",
+    "chess.js": "^1.4.0",
+    "typescript": "^5.8.3",
+    "websocket": "^1.0.35",
+    "ws": "^8.18.3"
+  }
+}
